@@ -1,5 +1,3 @@
-# Quiz Algorithm: 
-
 The user creates questions, answer key, and answer set for each question. A user can specify a max of 20 questions.
 
 * Max number of questions per quiz is 20.
