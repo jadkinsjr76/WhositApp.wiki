@@ -20,7 +20,7 @@ For the entire quiz, the user will specify a list of results. The user can speci
 The users will create and enter their own questions. The user can specify a max of 20 questions.
 
 ##### Example Question 1:
-What is your favorite color?
+* What is your favorite color?
 
 They will then create a set of answers for that specific question. A user can specify a max of 4 answers per question.
 
