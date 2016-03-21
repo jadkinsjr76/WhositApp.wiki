@@ -1,7 +1,7 @@
 The user creates questions, an answer key for each question, and a result set.
 
 * Max number of questions per quiz is 20.
-* Max number of answers per question is 5 (A,B,C,D).
+* Max number of answers per question is 4 (A,B,C,D).
 * Max number of results per quiz is 8.
 
 For the entire quiz, the user will specify a list of results. The user can specify a max of 8 results.
